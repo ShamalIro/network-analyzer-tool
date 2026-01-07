@@ -1,0 +1,27 @@
+Starting Nmap 7.98 ( https://nmap.org ) at 2026-01-04 00:20 +0530
+Nmap scan report for 192.168.8.1
+Host is up (0.012s latency).
+Not shown: 994 closed tcp ports (reset)
+PORT     STATE    SERVICE VERSION
+22/tcp   filtered ssh
+53/tcp   open     domain  dnsmasq 2.78
+80/tcp   open     http    GoAhead WebServer
+5060/tcp open     sip?
+5555/tcp filtered freeciv
+8888/tcp open     http    GoAhead WebServer
+1 service unrecognized despite returning data. If you know the service/version, please submit the following fingerprint at https://nmap.org/cgi-bin/submit.cgi?new-service :
+SF-Port5060-TCP:V=7.98%I=7%D=1/4%Time=69596500%P=i686-pc-windows-windows%r
+SF:(NULL,2,"\r\n")%r(GetRequest,4,"\r\n\r\n")%r(SIPOptions,4,"\r\n\r\n")%r
+SF:(GenericLines,2,"\r\n")%r(HTTPOptions,2,"\r\n")%r(RTSPRequest,2,"\r\n")
+SF:%r(RPCCheck,2,"\r\n")%r(DNSVersionBindReqTCP,2,"\r\n")%r(DNSStatusReque
+SF:stTCP,2,"\r\n")%r(Help,2,"\r\n")%r(SSLSessionReq,2,"\r\n")%r(TerminalSe
+SF:rverCookie,2,"\r\n")%r(TLSSessionReq,2,"\r\n")%r(Kerberos,2,"\r\n")%r(S
+SF:MBProgNeg,2,"\r\n")%r(X11Probe,2,"\r\n")%r(FourOhFourRequest,2,"\r\n")%
+SF:r(LPDString,2,"\r\n")%r(LDAPSearchReq,2,"\r\n")%r(LDAPBindReq,2,"\r\n")
+SF:%r(LANDesk-RC,2,"\r\n")%r(TerminalServer,2,"\r\n")%r(NCP,2,"\r\n")%r(No
+SF:tesRPC,2,"\r\n")%r(JavaRMI,2,"\r\n")%r(WMSRequest,2,"\r\n")%r(oracle-tn
+SF:s,2,"\r\n")%r(ms-sql-s,2,"\r\n")%r(afp,2,"\r\n")%r(giop,2,"\r\n");
+MAC Address: D8:D8:66:46:BE:49 (Shenzhen Tozed Technologies)
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 1 IP address (1 host up) scanned in 162.63 seconds
